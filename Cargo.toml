@@ -1,0 +1,13 @@
+[package]
+name = "realm-gameplay"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Standalone items, inventory, skills, gathering, combat, and trading for Rust games"
+license = "MIT"
+repository = "https://github.com/mpge/realm-gameplay"
+homepage = "https://realm.mpge.dev"
+
+[lints.rust]
+missing_docs = "deny"
+unsafe_code = "forbid"
